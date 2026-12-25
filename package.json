@@ -1,0 +1,1 @@
+{"name":"prediction-agent-starter","version":"0.1.0","description":"Prediction-market agent starter: odds -> move -> liquidity -> size checks via GroundMemo (free preview, x402 paid full)","type":"module","scripts":{"start":"node src/agent.js"},"license":"MIT","keywords":["prediction-market","ai-agent","x402","base","polymarket"]}
