@@ -68,3 +68,21 @@ the API base URL.
 GroundMemo never holds funds or keys and never signs for you. Odds are
 Polymarket market prices (implied probabilities), not investment advice and
 not a bet recommendation. No yield or return is promised.
+
+## Recommended: one-call prediction workflow (US$0.015)
+
+Instead of buying the four steps separately (US$0.019 total), call the
+bundled workflow — odds → move → liquidity → size in one report:
+
+```bash
+# Free preview (no wallet, no key)
+curl "https://groundmemo-muse.lovekry19950411.workers.dev/api/prediction/workflow/check?q=bitcoin&amount_usd=100&bankroll_usd=1000"
+# Paid full report: GET /api/prediction/workflow/check/full?... — US$0.015 via x402
+# (saves US$0.004 vs the four separate paid steps; failed calls are not charged)
+```
+
+GroundMemo today: 33 x402 shops / 38 MCP tools, USDC payment on six chains
+(Base, Solana, Polygon, Arbitrum, World, Monad) for the core prediction
+shops. Honest early numbers as of 2026-12-30: 20 external settled paid calls,
+0.072 USDC total, 10 external payers. Small and real — no scale claims.
+Informational only, not investment advice.
